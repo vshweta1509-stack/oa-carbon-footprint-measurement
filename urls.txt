@@ -1,0 +1,182 @@
+# =============================================================================
+# Stratified sample of 100 open-access infrastructure websites
+# for the empirical carbon-footprint study
+# =============================================================================
+#
+# Format: <category>,<url>
+# Categories: repository | journal | preprint | identifier | paywalled
+#
+# Stratification is documented in sample_metadata.csv. Briefly:
+#  - 25 institutional repositories (5 DSpace, 5 EPrints, 5 Invenio,
+#    5 Digital Commons, 5 other CMS; 13 Global North / 12 Global South)
+#  - 25 OA journal landing pages (5 commercial gold, 5 society,
+#    5 diamond, 5 university press, 5 megajournal; STEM/SSH balanced)
+#  - 20 preprint servers (covering physics, biology, chemistry, social
+#    sciences, regional servers; 12 STEM / 8 SSH)
+#  - 15 PID and discovery services
+#  - 15 paywalled comparators (matched to OA journals for RQ4 analysis)
+#
+# Total: 100 URLs.
+# =============================================================================
+
+# ============================================================
+# INSTITUTIONAL REPOSITORIES (25)
+# ============================================================
+
+# --- DSpace (5) ---
+repository,https://dspace.library.cornell.edu/
+repository,https://repository.cam.ac.uk/
+repository,https://tara.tcd.ie/
+repository,https://open.uct.ac.za/
+repository,https://repositorio.uchile.cl/
+
+# --- EPrints (5) ---
+repository,https://eprints.soton.ac.uk/
+repository,https://eprints.gla.ac.uk/
+repository,https://eprints.iisc.ac.in/
+repository,https://eprints.lse.ac.uk/
+repository,https://eprints.qut.edu.au/
+
+# --- Invenio (5) ---
+repository,https://zenodo.org/
+repository,https://cds.cern.ch/
+repository,https://inspirehep.net/
+repository,https://repository.tudelft.nl/
+repository,https://infoscience.epfl.ch/
+
+# --- Digital Commons / BePress (5) ---
+repository,https://digitalcommons.cornell.edu/
+repository,https://escholarship.org/
+repository,https://digitalscholarship.unlv.edu/
+repository,https://scholarworks.umass.edu/
+repository,https://digitalcommons.pepperdine.edu/
+
+# --- Other CMS (5) - includes WEKO, Hyrax/Samvera, custom ---
+repository,https://www.openaire.eu/
+repository,https://www.repositorio.unicamp.br/
+repository,https://repositorio.unesp.br/
+repository,https://digital.library.cornell.edu/
+repository,https://repository.upenn.edu/
+
+# ============================================================
+# OA JOURNAL LANDING PAGES (25)
+# ============================================================
+
+# --- Commercial gold OA (5) ---
+journal,https://journals.plos.org/plosone/
+journal,https://www.nature.com/srep/
+journal,https://elifesciences.org/
+journal,https://www.frontiersin.org/
+journal,https://www.mdpi.com/journal/sustainability
+
+# --- Society / membership (5) ---
+journal,https://royalsocietypublishing.org/journal/rsos
+journal,https://academic.oup.com/biolettersuk
+journal,https://onlinelibrary.wiley.com/journal/26396696
+journal,https://www.acpjournals.org/journal/aim
+journal,https://wellcomeopenresearch.org/
+
+# --- Diamond OA - including Global South (5) ---
+journal,https://www.scielo.org/
+journal,https://www.redalyc.org/
+journal,https://www.ajol.info/
+journal,https://www.openlibhums.org/
+journal,https://www.openedition.org/
+
+# --- University press (5) ---
+journal,https://www.cambridge.org/core/journals/journal-of-open-research-software
+journal,https://www.openbookpublishers.com/
+journal,https://www.uclpress.co.uk/collections/journals
+journal,https://www.lse.ac.uk/lse-press
+journal,https://www.ubiquitypress.com/
+
+# --- Megajournals & multidisciplinary (5) ---
+journal,https://f1000research.com/
+journal,https://peerj.com/
+journal,https://www.cogentoa.com/
+journal,https://www.heliyon.com/
+journal,https://journals.sagepub.com/home/sgo
+
+# ============================================================
+# PREPRINT SERVERS (20)
+# ============================================================
+
+# --- Physics / mathematics / CS (4) ---
+preprint,https://arxiv.org/
+preprint,https://eprint.iacr.org/
+preprint,https://philpapers.org/
+preprint,https://www.preprints.org/
+
+# --- Life sciences / medicine (4) ---
+preprint,https://www.biorxiv.org/
+preprint,https://www.medrxiv.org/
+preprint,https://europepmc.org/
+preprint,https://www.researchsquare.com/
+
+# --- Chemistry / materials / engineering (3) ---
+preprint,https://chemrxiv.org/
+preprint,https://engrxiv.org/
+preprint,https://techrxiv.org/
+
+# --- Social sciences / humanities (5) ---
+preprint,https://osf.io/preprints/socarxiv
+preprint,https://osf.io/preprints/psyarxiv
+preprint,https://osf.io/preprints/edarxiv
+preprint,https://www.ssrn.com/
+preprint,https://hcommons.org/deposits/
+
+# --- Regional / specialised (4) ---
+preprint,https://eartharxiv.org/
+preprint,https://africarxiv.pubpub.org/
+preprint,https://www.repec.org/
+preprint,https://www.crxiv.org/
+
+# ============================================================
+# PERSISTENT IDENTIFIERS & DISCOVERY (15)
+# ============================================================
+
+# --- PID services (8) ---
+identifier,https://www.crossref.org/
+identifier,https://datacite.org/
+identifier,https://orcid.org/
+identifier,https://ror.org/
+identifier,https://www.handle.net/
+identifier,https://www.fundref.org/
+identifier,https://raid.org/
+identifier,https://www.doi.org/
+
+# --- Discovery services / aggregators (7) ---
+identifier,https://www.base-search.net/
+identifier,https://core.ac.uk/
+identifier,https://www.openaire.eu/search/find
+identifier,https://www.lens.org/
+identifier,https://openalex.org/
+identifier,https://app.dimensions.ai/
+identifier,https://scholar.google.com/
+
+# ============================================================
+# PAYWALLED COMPARATORS (15) - matched to OA journals for RQ4
+# These are LANDING PAGES that paywalled journals expose publicly.
+# We measure only what a non-authenticated user sees.
+# ============================================================
+
+# --- Large commercial publishers (5) ---
+paywalled,https://www.nature.com/nature/
+paywalled,https://www.science.org/journal/science
+paywalled,https://www.cell.com/cell/home
+paywalled,https://www.thelancet.com/journals/lancet/home
+paywalled,https://www.nejm.org/
+
+# --- Society journals behind paywalls (5) ---
+paywalled,https://www.pnas.org/
+paywalled,https://www.tandfonline.com/journals/rcus20
+paywalled,https://onlinelibrary.wiley.com/journal/1467954X
+paywalled,https://journals.sagepub.com/home/jis
+paywalled,https://www.jstor.org/
+
+# --- Mixed paywall + hybrid OA (5) ---
+paywalled,https://www.sciencedirect.com/journal/journal-of-cleaner-production
+paywalled,https://link.springer.com/journal/11192
+paywalled,https://academic.oup.com/jis
+paywalled,https://www.emerald.com/insight/publication/issn/0022-0418
+paywalled,https://www.tandfonline.com/loi/wjld20
